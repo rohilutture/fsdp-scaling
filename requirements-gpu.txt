@@ -1,0 +1,6 @@
+# For the multi-GPU Linux benchmark box. FSDP2 (torch.distributed.fsdp.fully_shard) needs PyTorch >= 2.6.
+torch>=2.6
+numpy
+matplotlib
+pandas
+pytest
